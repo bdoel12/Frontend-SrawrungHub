@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar / Masuk (Mahasiswa) — SrawungHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tailwind.css">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body class="bg-background text-on-background font-body" data-page="daftar">
+  <div class="min-h-screen max-w-[390px] mx-auto px-page-margin py-section flex flex-col justify-between gap-section">
+    <header class="flex items-center justify-between">
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Kembali" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface active:scale-[0.96] transition-transform duration-button-press">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M15 18l-6-6 6-6"></path>
+        </svg>
+      </button>
+      <span class="font-headline text-headline-md text-on-background" data-design-text-token="headline-md">SrawungHub</span>
+      <div class="w-11"></div>
+    </header>
+
+    <main class="flex-1 flex flex-col justify-center gap-gutter-lg">
+      <!-- Segmented control -->
+      <div class="bg-surface-container rounded-full p-1 grid grid-cols-2 gap-1" role="tablist">
+        <button type="button" role="tab" aria-selected="true" class="py-2.5 rounded-full bg-primary text-on-primary font-label text-label-sm">
+          <span data-design-text-token="label-sm">Mahasiswa aktif</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="py-2.5 rounded-full text-on-surface-variant font-label text-label-sm">
+          <span data-design-text-token="label-sm">Alumni</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 class="font-headline text-display-lg-mobile text-on-background text-balance" data-design-text-token="display-lg-mobile">Masuk ke ruang civitas UII</h1>
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">Verifikasi cepat pakai email mahasiswa aktif.</p>
+      </div>
+
+      <form class="flex flex-col gap-gutter-lg" onsubmit="return false;">
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="email" class="flex flex-col gap-1.5">
+          <span class="font-label text-label-lg text-on-background" data-design-text-token="label-lg">Email kampus</span>
+          <input type="email" placeholder="nim@students.uii.ac.id" inputmode="email" aria-describedby="email-kampus-note" class="w-full px-4 py-3.5 rounded-card bg-surface border-[1.5px] border-outline-subtle text-on-surface font-body text-body-lg placeholder:text-on-surface-variant focus:border-outline focus:ring-0">
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-lg text-on-background" data-design-text-token="label-lg">Kata sandi</span>
+          <input type="password" placeholder="Minimal 8 karakter" autocomplete="current-password" class="w-full px-4 py-3.5 rounded-card bg-surface border-[1.5px] border-outline-subtle text-on-surface font-body text-body-lg placeholder:text-on-surface-variant focus:border-outline focus:ring-0">
+        </label>
+
+        <div id="email-kampus-note" class="bg-surface-container rounded-card p-gutter-lg flex items-start gap-gutter-md">
+          <svg class="w-5 h-5 shrink-0 text-on-surface mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 16v-4M12 8h.01"></path>
+          </svg>
+          <p class="font-body text-body-md text-on-surface-container text-pretty" data-design-text-token="body-md">Pakai email kampus (@students.uii.ac.id) untuk verifikasi</p>
+        </div>
+
+        <div class="flex flex-col gap-bento-gap pt-gutter-sm">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg active:scale-[0.96] transition-transform duration-button-press">
+            <span data-design-text-token="label-lg">Daftar</span>
+          </button>
+
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-transparent text-on-background border-[1.5px] border-outline font-label text-label-lg active:scale-[0.96] transition-transform duration-button-press">
+            <span data-design-text-token="label-lg">Sudah punya akun? Masuk</span>
+          </button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="text-center">
+      <p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Khusus civitas Universitas Islam Indonesia.</p>
+    </footer>
+  </div>
+
+
+</body></html>

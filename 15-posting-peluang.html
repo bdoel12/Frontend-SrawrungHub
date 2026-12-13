@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Posting Peluang — SrawungHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tailwind.css">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body class="bg-background text-on-background font-body" data-page="posting">
+  <div class="min-h-screen max-w-[390px] mx-auto pb-28 flex flex-col">
+    <header class="px-page-margin pt-section pb-gutter-md flex items-center justify-between">
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Kembali" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface active:scale-[0.96] transition-transform duration-button-press">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+      </button>
+      <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Pemberi peluang</span>
+      <div class="w-11"></div>
+    </header>
+
+    <main class="px-page-margin flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-1">
+        <h1 class="font-headline text-display-lg-mobile text-on-background text-balance" data-design-text-token="display-lg-mobile">Pasang peluang baru</h1>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Untuk mahasiswa, alumni, dan organisasi UII</p>
+      </div>
+
+      <!-- Cover upload area -->
+      <button type="button" class="w-full aspect-video rounded-card border-[1.5px] border-dashed border-outline bg-surface flex flex-col items-center justify-center gap-gutter-sm">
+        <svg class="w-6 h-6 text-on-surface" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg>
+        <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Tambah gambar sampul</span>
+      </button>
+
+      <!-- 5 colored type pills -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-lg text-on-background" data-design-text-token="label-lg">Tipe peluang</span>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <button type="button" class="px-3.5 py-2 rounded-full bg-freelance border-[1.5px] border-outline text-on-freelance font-label text-label-sm"><span data-design-text-token="label-sm">Freelance</span></button>
+          <button type="button" class="px-3.5 py-2 rounded-full bg-part-time text-on-part-time font-label text-label-sm"><span data-design-text-token="label-sm">Part time</span></button>
+          <button type="button" class="px-3.5 py-2 rounded-full bg-magang text-on-magang font-label text-label-sm"><span data-design-text-token="label-sm">Magang</span></button>
+          <button type="button" class="px-3.5 py-2 rounded-full bg-volunteer text-on-volunteer font-label text-label-sm"><span data-design-text-token="label-sm">Volunteer</span></button>
+          <button type="button" class="px-3.5 py-2 rounded-full bg-project-collab text-on-project-collab font-label text-label-sm"><span data-design-text-token="label-sm">Project Collab</span></button>
+        </div>
+      </section>
+
+      <form class="flex flex-col gap-gutter-md" onsubmit="return false;">
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-lg text-on-background" data-design-text-token="label-lg">Judul</span>
+          <input type="text" placeholder="Contoh: Desain poster UMKM kopi" class="w-full px-4 py-3 rounded-card bg-surface border-[1.5px] border-outline-subtle text-on-surface font-body text-body-lg placeholder:text-on-surface-variant focus:border-outline focus:ring-0">
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-lg text-on-background" data-design-text-token="label-lg">Deskripsi</span>
+          <textarea rows="3" placeholder="Jelaskan ruang lingkup kerja dan hasil yang diharapkan..." class="w-full p-gutter-lg rounded-card bg-surface border-[1.5px] border-outline-subtle text-on-surface font-body text-body-lg placeholder:text-on-surface-variant focus:border-outline focus:ring-0 resize-none"></textarea>
+        </label>
+
+        <section class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-lg text-on-background" data-design-text-token="label-lg">Keahlian</span>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm"><span data-design-text-token="label-sm">Figma</span></button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm"><span data-design-text-token="label-sm">Canva</span></button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface font-label text-label-sm"><span data-design-text-token="label-sm">React</span></button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface font-label text-label-sm"><span data-design-text-token="label-sm">Penulisan</span></button>
+          </div>
+        </section>
+
+        <div class="grid grid-cols-2 gap-bento-gap">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-lg text-on-background" data-design-text-token="label-lg">Jam / minggu</span>
+            <input type="text" value="4 jam" class="w-full px-4 py-3 rounded-card bg-surface border-[1.5px] border-outline-subtle text-on-surface font-body text-body-lg tabular-nums focus:border-outline focus:ring-0">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-lg text-on-background" data-design-text-token="label-lg">Imbalan</span>
+            <input type="text" value="Rp300.000" class="w-full px-4 py-3 rounded-card bg-surface border-[1.5px] border-outline-subtle text-on-surface font-body text-body-lg tabular-nums focus:border-outline focus:ring-0">
+          </label>
+        </div>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-lg text-on-background" data-design-text-token="label-lg">Deadline</span>
+          <input type="text" value="25 Desember 2026" class="w-full px-4 py-3 rounded-card bg-surface border-[1.5px] border-outline-subtle text-on-surface font-body text-body-lg focus:border-outline focus:ring-0">
+        </label>
+      </form>
+    </main>
+
+    <footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-background border-t-[1.5px] border-outline-subtle px-page-margin py-gutter-md z-20">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg active:scale-[0.96] transition-transform duration-button-press">
+        <span data-design-text-token="label-lg">Terbitkan</span>
+      </button>
+    </footer>
+  </div>
+
+
+</body></html>

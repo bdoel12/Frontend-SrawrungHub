@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onboarding — SrawungHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tailwind.css">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body class="bg-background text-on-background font-body" data-page="onboarding">
+  <div class="min-h-screen max-w-[390px] mx-auto flex flex-col justify-between">
+    <!-- Top Header + Lurik Band -->
+    <div>
+      <header class="px-page-margin pt-section pb-gutter-md flex items-center justify-between">
+        <span class="font-headline text-headline-md text-on-background" data-design-text-token="headline-md">SrawungHub</span>
+        <a href="#lewati" class="font-label text-label-lg text-on-surface-variant hover:text-on-background px-2 py-1" data-design-text-token="label-lg">Lewati</a>
+      </header>
+      <div aria-hidden="true" class="h-1.5 w-full flex overflow-hidden">
+        <div class="flex-1 bg-indigo"></div><div class="w-1 bg-background"></div><div class="w-2 bg-soga"></div><div class="w-1 bg-background"></div><div class="flex-1 bg-indigo"></div><div class="w-1 bg-background"></div><div class="w-2 bg-soga"></div><div class="w-1 bg-background"></div><div class="flex-1 bg-indigo"></div><div class="w-1 bg-background"></div><div class="w-2 bg-soga"></div><div class="w-1 bg-background"></div><div class="flex-1 bg-indigo"></div>
+      </div>
+    </div>
+
+    <main class="px-page-margin py-gutter-lg flex-1 flex flex-col justify-center">
+      <!-- Slide 1 -->
+      <section data-slide="0" class="flex flex-col gap-gutter-lg">
+        <div class="grid grid-cols-2 gap-bento-gap">
+          <!-- Kawung indigo tile -->
+          <div class="relative overflow-hidden bg-indigo text-on-indigo rounded-card p-gutter-lg min-h-[168px] flex flex-col justify-between">
+            <svg aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full text-on-indigo opacity-15" viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+              <defs><pattern id="kw1" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="0" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="40" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="20" cy="40" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="0" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle></pattern></defs>
+              <rect width="120" height="120" fill="url(#kw1)"></rect>
+            </svg>
+            <span class="relative px-2.5 py-1 self-start rounded-full bg-surface text-on-surface font-label text-label-sm" data-design-text-token="label-sm">UII</span>
+            <span class="relative font-headline text-headline-md" data-design-text-token="headline-md">Info &amp; Peluang</span>
+          </div>
+          <!-- Portrait poster tile -->
+          <div class="row-span-2 rounded-card border-[1.5px] border-outline overflow-hidden bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyqJ7BG9HejHOM8iGL3sTMxBwiNsMTq8Z0-iaDMeW6Pc8M4RYedPYEcPfhpiYeVxinpFwn_sUSCgKcM_LkMfZ125ntrrh6_WqqHC3DXhMmU_fbBlKXYh3PSupdbBZrKFI0X8UvQYlR9BC2wnuL6RhAOeb13n_IvXJ2tEdrOq-zVzvmimMZFbppOBh3GBZMnpmnTJSA6ISmJshY9ytDAYUxqsHTuG_6GO792LdxIBzimS5paVlDf5CeNQiwesuQ" alt="Poster Seminar Nasional Karier Digital" class="w-full h-full object-cover aspect-[4/5]">
+          </div>
+          <!-- Category block -->
+          <div class="bg-freelance text-on-freelance rounded-card p-gutter-lg flex items-center justify-between">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Freelance</span>
+            <div class="w-5 h-5 rounded-full bg-primary"></div>
+          </div>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 class="font-headline text-display-lg-mobile text-on-background text-balance" data-design-text-token="display-lg-mobile">Satu tempat untuk civitas UII</h1>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">Semua info kampus, agenda seminar, dan peluang karier mahasiswa maupun alumni berkumpul rapi di sini.</p>
+        </div>
+      </section>
+
+      <!-- Slide 2 -->
+      <section data-slide="1" class="hidden flex-col gap-gutter-lg">
+        <div class="grid grid-cols-2 gap-bento-gap">
+          <div class="row-span-2 rounded-card border-[1.5px] border-outline overflow-hidden bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5hfZlfAm32QjJ7WiptiXpuZ5mbVgtS7SRbph2S8URJEcyjwAWwjg-7B5wRDR2Boy9l8Dz8i0yXamcF0ktZehlNwEWomsyVcyUXOxe_ceMtLpil9cgYV3raqqD9qdoFtF_orSyUKHY9hMVDuQXEx3PJDBUM07eTkQq_xaqDlLHIu0Y2HY0jKtg-iHYrTDtIdRyIWsFGmsgVRZK-r7Z14EHtbYS3QBqPF_aftNngbu58kEUb_yhWQzqA1aIIQ" alt="Poster Workshop UI/UX" class="w-full h-full object-cover aspect-[4/5]">
+          </div>
+          <div class="relative overflow-hidden bg-soga text-on-soga rounded-card p-gutter-lg min-h-[140px] flex flex-col justify-between">
+            <svg aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full text-on-soga opacity-15" viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+              <defs><pattern id="kw2" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="0" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="40" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="20" cy="40" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="0" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle></pattern></defs>
+              <rect width="120" height="120" fill="url(#kw2)"></rect>
+            </svg>
+            <span class="relative font-headline text-headline-md" data-design-text-token="headline-md">Srawung Career</span>
+          </div>
+          <div class="bg-part-time text-on-part-time rounded-card p-gutter-lg flex flex-col gap-1">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Part time · Magang</span>
+            <span class="font-title text-title-md" data-design-text-token="title-md">Kerja nyata</span>
+          </div>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 class="font-headline text-display-lg-mobile text-on-background text-balance" data-design-text-token="display-lg-mobile">Cari peluang, bukan cuma info</h1>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">Temukan proyek freelance, magang, part time, hingga kolaborasi lintas prodi yang cocok dengan waktumu.</p>
+        </div>
+      </section>
+
+      <!-- Slide 3 -->
+      <section data-slide="2" class="hidden flex-col gap-gutter-lg">
+        <div class="grid grid-cols-2 gap-bento-gap">
+          <div class="bg-volunteer text-on-volunteer rounded-card p-gutter-lg flex flex-col justify-between min-h-[120px]">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Volunteer</span>
+            <span class="font-title text-title-md" data-design-text-token="title-md">Lintas fakultas</span>
+          </div>
+          <div class="row-span-2 rounded-card border-[1.5px] border-outline overflow-hidden bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHQj91Vvv_SJKZV-vDiTH8bBvP8OykBMpZ5XcsX6J-FSJY3lgSkl2htXWrg055NyUsikfzXZmELSaR1cOrcXNeyqqGbsbHXMgeAIxhVqdS16mS9oPNiKlvErvIo5_M7Xvse5BCntxG8yUpxNd_G_rVMkJQyazFSOcppIZU6Ow3NJgLsVB0FRQcgkJ-9oVr850pqgVQWexOoLG3ZQ_yB593ljAXHxCixaty4SH7yEY1iGyKdW1ym8h9d_Ij5LFgRhM" alt="Poster Kompetisi" class="w-full h-full object-cover aspect-[4/5]">
+          </div>
+          <div class="relative overflow-hidden bg-indigo text-on-indigo rounded-card p-gutter-lg min-h-[140px] flex items-end">
+            <svg aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full text-on-indigo opacity-15" viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+              <defs><pattern id="kw3" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="0" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="40" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="20" cy="40" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="0" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle></pattern></defs>
+              <rect width="120" height="120" fill="url(#kw3)"></rect>
+            </svg>
+            <span class="relative font-headline text-headline-md" data-design-text-token="headline-md">Alumni &amp; Mahasiswa</span>
+          </div>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 class="font-headline text-display-lg-mobile text-on-background text-balance" data-design-text-token="display-lg-mobile">Kenal, bergaul, tumbuh bareng</h1>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">Bangun koneksi hangat sesama civitas UII, dari mahasiswa baru sampai alumni yang sudah berkarya.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="px-page-margin pb-section flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-sm" role="tablist" aria-label="Slide onboarding">
+        <button type="button" data-dot="0" aria-label="Slide 1" class="w-7 h-2.5 rounded-full bg-primary transition-all"></button>
+        <button type="button" data-dot="1" aria-label="Slide 2" class="w-2.5 h-2.5 rounded-full bg-outline-subtle transition-all"></button>
+        <button type="button" data-dot="2" aria-label="Slide 3" class="w-2.5 h-2.5 rounded-full bg-outline-subtle transition-all"></button>
+      </div>
+      <button id="btn-next-slide" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg active:scale-[0.96] transition-transform duration-button-press">
+        <span data-design-text-token="label-lg">Lanjut</span>
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 5l7 7-7 7"></path>
+        </svg>
+      </button>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var current = 0;
+      var slides = document.querySelectorAll('[data-slide]');
+      var dots = document.querySelectorAll('[data-dot]');
+      var nextBtn = document.getElementById('btn-next-slide');
+      function showSlide(idx) {
+        current = idx;
+        slides.forEach(function (el, i) {
+          el.classList.toggle('hidden', i !== idx);
+          el.classList.toggle('flex', i === idx);
+        });
+        dots.forEach(function (dot, i) {
+          dot.className = i === idx
+            ? 'w-7 h-2.5 rounded-full bg-primary transition-all'
+            : 'w-2.5 h-2.5 rounded-full bg-outline-subtle transition-all';
+        });
+      }
+      dots.forEach(function (dot, i) { dot.addEventListener('click', function () { showSlide(i); }); });
+      nextBtn.addEventListener('click', function () { showSlide((current + 1) % slides.length); });
+    })();
+  </script>
+
+
+</body></html>

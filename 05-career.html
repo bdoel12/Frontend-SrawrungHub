@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career (Hub) — SrawungHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tailwind.css">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body class="bg-background text-on-background font-body" data-page="career">
+  <div class="min-h-screen max-w-[390px] mx-auto pb-24 flex flex-col">
+    <!-- Top Lurik Band -->
+    <div aria-hidden="true" class="h-1.5 w-full flex overflow-hidden">
+      <div class="flex-1 bg-indigo"></div><div class="w-1 bg-background"></div><div class="w-2 bg-soga"></div><div class="w-1 bg-background"></div><div class="flex-1 bg-indigo"></div><div class="w-1 bg-background"></div><div class="w-2 bg-soga"></div><div class="w-1 bg-background"></div><div class="flex-1 bg-indigo"></div><div class="w-1 bg-background"></div><div class="w-2 bg-soga"></div><div class="w-1 bg-background"></div><div class="flex-1 bg-indigo"></div>
+    </div>
+
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between">
+      <h1 class="font-headline text-display-lg-mobile text-on-background" data-design-text-token="display-lg-mobile">Srawung Career</h1>
+      <button type="button" aria-label="Pasang peluang" class="w-10 h-10 rounded-full bg-primary text-on-primary inline-flex items-center justify-center active:scale-[0.96] transition-transform duration-button-press">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 5v14M5 12h14"></path>
+        </svg>
+      </button>
+    </header>
+
+    <main class="px-page-margin flex flex-col gap-gutter-lg">
+      <!-- Search -->
+      <label class="relative flex items-center">
+        <span class="sr-only font-label text-label-lg" data-design-text-token="label-lg">Cari peluang karier</span>
+        <span aria-hidden="true" class="absolute left-4 text-on-surface-variant pointer-events-none">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>
+        </span>
+        <input type="search" placeholder="Cari posisi, skill, atau pemberi..." class="w-full pl-11 pr-4 py-3 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface font-body text-body-lg placeholder:text-on-surface-variant focus:border-outline focus:ring-0">
+      </label>
+
+      <!-- Filter chips with color dots -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto pb-1">
+        <button type="button" class="shrink-0 px-3.5 py-2 rounded-full bg-primary text-on-primary font-label text-label-sm"><span data-design-text-token="label-sm">Semua</span></button>
+        <button type="button" class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle font-label text-label-sm"><span class="w-2.5 h-2.5 rounded-full bg-freelance border border-outline"></span><span data-design-text-token="label-sm">Freelance</span></button>
+        <button type="button" class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle font-label text-label-sm"><span class="w-2.5 h-2.5 rounded-full bg-part-time border border-outline"></span><span data-design-text-token="label-sm">Part time</span></button>
+        <button type="button" class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle font-label text-label-sm"><span class="w-2.5 h-2.5 rounded-full bg-magang border border-outline"></span><span data-design-text-token="label-sm">Magang</span></button>
+        <button type="button" class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle font-label text-label-sm"><span class="w-2.5 h-2.5 rounded-full bg-volunteer border border-outline"></span><span data-design-text-token="label-sm">Volunteer</span></button>
+        <button type="button" class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle font-label text-label-sm"><span class="w-2.5 h-2.5 rounded-full bg-project-collab border border-outline"></span><span data-design-text-token="label-sm">Project Collab</span></button>
+      </div>
+
+      <!-- Bento: 1 large featured card + 2 small cards -->
+      <section class="grid grid-cols-2 gap-bento-gap">
+        <article class="col-span-2 bg-surface rounded-card border-[1.5px] border-outline overflow-hidden flex flex-col">
+          <div class="aspect-video w-full border-b-[1.5px] border-outline bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkk5mI5n5LL3P97htBUr0XSTUSh0f-0_69_Y51ObC8sx9yAn2biGYhxA6_ObvlMYhH_kPJTdCglekUr3e_qgjs9tMnEtJ_NNEymLovDTiQyNK0teWG96cyn99XdEoyhjLqQCnHbjjMreLptxLlNFDdd84nGsOfE-xwVJrZ7xquFA4XSEyMbYzo4ca2VtMUe-OU095R_mlrHAEoHACbVgmMOPQPZft_M8Jk9__kkRWfNvI4h7AncklM" alt="Cover Desain poster UMKM kopi" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <div class="w-8 h-8 rounded-inner bg-freelance border-[1.5px] border-outline flex items-center justify-center font-title text-label-sm" data-design-text-token="label-sm">KS</div>
+                <span class="px-2.5 py-0.5 rounded-full bg-freelance text-on-freelance font-label text-label-sm" data-design-text-token="label-sm">Freelance</span>
+              </div>
+              <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">Rp300.000</span>
+            </div>
+            <h2 class="font-headline text-headline-md text-on-surface text-balance" data-design-text-token="headline-md">Desain poster UMKM kopi</h2>
+          </div>
+        </article>
+
+        <article class="bg-magang text-on-magang rounded-card p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Magang</span>
+          <span class="font-headline text-headline-md text-balance" data-design-text-token="headline-md">6 posisi buka di Jogja</span>
+        </article>
+
+        <article class="bg-project-collab text-on-project-collab rounded-card p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Project Collab</span>
+          <span class="font-headline text-headline-md text-balance" data-design-text-token="headline-md">Tim lomba Gemastik</span>
+        </article>
+      </section>
+
+      <!-- List cards -->
+      <section class="flex flex-col gap-bento-gap">
+        <article class="bg-surface rounded-card border-[1.5px] border-outline-subtle p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <div class="w-12 h-12 rounded-inner bg-part-time border-[1.5px] border-outline flex items-center justify-center shrink-0 font-headline text-title-md" data-design-text-token="title-md">RA</div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-1">
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Rizky Aditya</span>
+                <span class="px-2 py-0.5 rounded-full bg-indigo text-on-indigo font-label text-label-sm" data-design-text-token="label-sm">Alumni</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface mt-0.5" data-design-text-token="title-md">Asisten Desain Produk</h3>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-0.5 rounded-full bg-part-time text-on-part-time font-label text-label-sm" data-design-text-token="label-sm">Part time</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-container font-label text-label-sm" data-design-text-token="label-sm">Figma</span>
+          </div>
+          <div class="flex items-center justify-between pt-1">
+            <span class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">8 jam/mgg · Rp800.000</span>
+            <button type="button" class="px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-sm"><span data-design-text-token="label-sm">Lihat</span></button>
+          </div>
+        </article>
+
+        <article class="bg-surface rounded-card border-[1.5px] border-outline-subtle p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <div class="w-12 h-12 rounded-inner bg-volunteer border-[1.5px] border-outline flex items-center justify-center shrink-0 font-headline text-title-md" data-design-text-token="title-md">BM</div>
+            <div class="flex-1 min-w-0">
+              <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">BEM FTI UII</span>
+              <h3 class="font-title text-title-md text-on-surface mt-0.5" data-design-text-token="title-md">Relawan Dokumentasi Milad</h3>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-0.5 rounded-full bg-volunteer text-on-volunteer font-label text-label-sm" data-design-text-token="label-sm">Volunteer</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-container font-label text-label-sm" data-design-text-token="label-sm">Video editing</span>
+          </div>
+          <div class="flex items-center justify-between pt-1">
+            <span class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">2 hari · Sertifikat + Konsumsi</span>
+            <button type="button" class="px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-sm"><span data-design-text-token="label-sm">Lihat</span></button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="Navigasi utama" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-surface border-t-[1.5px] border-outline-subtle px-page-margin py-2.5 z-20">
+      <ul class="grid grid-cols-4 gap-1">
+        <li><a href="#beranda" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"></path></svg><span class="font-label text-label-sm" data-design-text-token="label-sm">Beranda</span></a></li>
+        <li><a href="#career" aria-current="page" class="flex flex-col items-center gap-1 py-1 text-on-background"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path></svg><span class="font-label text-label-sm" data-design-text-token="label-sm">Career</span></a></li>
+        <li><a href="#info" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg><span class="font-label text-label-sm" data-design-text-token="label-sm">Info</span></a></li>
+        <li><a href="#profil" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"></path></svg><span class="font-label text-label-sm" data-design-text-token="label-sm">Profil</span></a></li>
+      </ul>
+    </nav>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Lamar — SrawungHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tailwind.css">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body class="bg-background text-on-background font-body" data-page="lamar">
+  <div class="min-h-screen max-w-[390px] mx-auto pb-28 flex flex-col">
+    <header class="px-page-margin pt-section pb-gutter-lg flex items-center justify-between">
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Kembali" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface active:scale-[0.96] transition-transform duration-button-press">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+      </button>
+      <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Desain poster UMKM kopi</span>
+      <div class="w-11"></div>
+    </header>
+
+    <main class="px-page-margin flex-1 flex flex-col gap-section">
+      <h1 class="font-headline text-display-lg-mobile text-on-background text-balance" data-design-text-token="display-lg-mobile">Kenapa kamu cocok?</h1>
+
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <label for="motivasi-input" class="font-label text-label-lg text-on-background" data-design-text-token="label-lg">Motivasi singkat</label>
+          <span id="char-count" class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">0/300</span>
+        </div>
+        <textarea id="motivasi-input" rows="4" maxlength="300" placeholder="Pernah bikin poster acara kampus pakai Figma dan Canva, siap bantu revisi cepat..." class="w-full p-gutter-lg rounded-card bg-surface border-[1.5px] border-outline-subtle text-on-surface font-body text-body-lg placeholder:text-on-surface-variant focus:border-outline focus:ring-0 resize-none"></textarea>
+      </section>
+
+      <!-- Lampirkan dari portofolio -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-lg text-on-background" data-design-text-token="label-lg">Lampirkan dari portofolio</span>
+        <div class="grid grid-cols-2 gap-bento-gap">
+          <button type="button" data-port aria-pressed="true" class="text-left rounded-card border-[1.5px] border-outline bg-surface overflow-hidden p-1.5 flex flex-col gap-1.5">
+            <div class="rounded-inner overflow-hidden aspect-[4/3] bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDjQjWd0c0TOmvCHEY44KpwXadsBaQrs5tpx2gyQU4T5wSoIxO8Tnzkd_Ai737tToQCg_khrIzb_NsJemZzlQnr_K5cTOakOmVVvErcorGwnYz69RQ9yaY10794AWZztmKnYu_VY6k0AAhwGvMExTrHuZN09ImtS5oFezIab-m-RC_cBO84itttwYqFNrMHqllaZjyUSZUPtnR3WEJ6hekRziok8DaE8H5SkvLd-Qd9-J-v9w" alt="Poster Kopi" class="w-full h-full object-cover">
+            </div>
+            <span class="px-1.5 pb-1 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Poster Kopi</span>
+          </button>
+          <button type="button" data-port aria-pressed="false" class="text-left rounded-card border-[1.5px] border-outline-subtle bg-surface overflow-hidden p-1.5 flex flex-col gap-1.5">
+            <div class="rounded-inner overflow-hidden aspect-[4/3] bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtrx0kioZvGMBzMXyCwYJ2B06X2HPWDZAsrSkob7BaXh6m-dg4taelnls5tYcZ-6zl84gLttaJNc2HprjT34aUmzNBXdhnbil7GvkrjGafF7slfT7uOteuC4TLE0uS1SBrtWYINHa2fL7In97C6-f7z1qc3sMx60RNkiuFD-knWtQUMRk-wI3q9rm58DKKoh1K1Z9FnyvA1O7711dfu3KZsvh6nxQWYBj33EYEBua6AryRiA" alt="UI Aplikasi Kampus" class="w-full h-full object-cover">
+            </div>
+            <span class="px-1.5 pb-1 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">UI Aplikasi Kampus</span>
+          </button>
+        </div>
+      </section>
+
+      <label class="flex flex-col gap-1.5">
+        <span class="font-label text-label-lg text-on-background" data-design-text-token="label-lg">Link tambahan (opsional)</span>
+        <input type="url" placeholder="https://behance.net/putri-uii" class="w-full px-4 py-3.5 rounded-card bg-surface border-[1.5px] border-outline-subtle text-on-surface font-body text-body-lg placeholder:text-on-surface-variant focus:border-outline focus:ring-0">
+      </label>
+
+      <section class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-lg text-on-background" data-design-text-token="label-lg">Ketersediaan hari</span>
+        <div class="flex flex-wrap gap-gutter-sm" id="hari-pills">
+          <button type="button" data-day aria-pressed="true" class="px-3.5 py-2 rounded-full bg-primary text-on-primary font-label text-label-sm"><span data-design-text-token="label-sm">Sen</span></button>
+          <button type="button" data-day aria-pressed="false" class="px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface font-label text-label-sm"><span data-design-text-token="label-sm">Sel</span></button>
+          <button type="button" data-day aria-pressed="true" class="px-3.5 py-2 rounded-full bg-primary text-on-primary font-label text-label-sm"><span data-design-text-token="label-sm">Rab</span></button>
+          <button type="button" data-day aria-pressed="false" class="px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface font-label text-label-sm"><span data-design-text-token="label-sm">Kam</span></button>
+          <button type="button" data-day aria-pressed="true" class="px-3.5 py-2 rounded-full bg-primary text-on-primary font-label text-label-sm"><span data-design-text-token="label-sm">Jum</span></button>
+          <button type="button" data-day aria-pressed="false" class="px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface font-label text-label-sm"><span data-design-text-token="label-sm">Sab</span></button>
+          <button type="button" data-day aria-pressed="false" class="px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface font-label text-label-sm"><span data-design-text-token="label-sm">Min</span></button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-background border-t-[1.5px] border-outline-subtle px-page-margin py-gutter-md z-20">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg active:scale-[0.96] transition-transform duration-button-press">
+        <span data-design-text-token="label-lg">Kirim lamaran</span>
+      </button>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var ta = document.getElementById('motivasi-input');
+      var count = document.getElementById('char-count');
+      ta.addEventListener('input', function () { count.textContent = ta.value.length + '/300'; });
+      document.querySelectorAll('#hari-pills [data-day]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var active = btn.getAttribute('aria-pressed') === 'true';
+          btn.setAttribute('aria-pressed', active ? 'false' : 'true');
+          btn.className = active
+            ? 'px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface font-label text-label-sm'
+            : 'px-3.5 py-2 rounded-full bg-primary text-on-primary font-label text-label-sm';
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

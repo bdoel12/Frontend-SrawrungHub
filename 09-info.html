@@ -1,0 +1,106 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Info (Hub) — SrawungHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tailwind.css">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body class="bg-background text-on-background font-body" data-page="info">
+  <div class="min-h-screen max-w-[390px] mx-auto pb-24 flex flex-col">
+    <!-- Top Lurik Band -->
+    <div aria-hidden="true" class="h-1.5 w-full flex overflow-hidden">
+      <div class="flex-1 bg-indigo"></div><div class="w-1 bg-background"></div><div class="w-2 bg-soga"></div><div class="w-1 bg-background"></div><div class="flex-1 bg-indigo"></div><div class="w-1 bg-background"></div><div class="w-2 bg-soga"></div><div class="w-1 bg-background"></div><div class="flex-1 bg-indigo"></div><div class="w-1 bg-background"></div><div class="w-2 bg-soga"></div><div class="w-1 bg-background"></div><div class="flex-1 bg-indigo"></div>
+    </div>
+
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md">
+      <h1 class="font-headline text-display-lg-mobile text-on-background" data-design-text-token="display-lg-mobile">Srawung Info</h1>
+    </header>
+
+    <main class="px-page-margin flex flex-col gap-gutter-lg">
+      <!-- Search -->
+      <label class="relative flex items-center">
+        <span class="sr-only font-label text-label-lg" data-design-text-token="label-lg">Cari info kampus</span>
+        <span aria-hidden="true" class="absolute left-4 text-on-surface-variant pointer-events-none">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>
+        </span>
+        <input type="search" placeholder="Cari event, seminar, atau pengumuman..." class="w-full pl-11 pr-4 py-3 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface font-body text-body-lg placeholder:text-on-surface-variant focus:border-outline focus:ring-0">
+      </label>
+
+      <!-- Category chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto pb-1">
+        <button type="button" class="shrink-0 px-3.5 py-2 rounded-full bg-primary text-on-primary font-label text-label-sm"><span data-design-text-token="label-sm">Semua</span></button>
+        <button type="button" class="shrink-0 px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle font-label text-label-sm"><span data-design-text-token="label-sm">Event</span></button>
+        <button type="button" class="shrink-0 px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle font-label text-label-sm"><span data-design-text-token="label-sm">Seminar dan Workshop</span></button>
+        <button type="button" class="shrink-0 px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle font-label text-label-sm"><span data-design-text-token="label-sm">Organisasi</span></button>
+        <button type="button" class="shrink-0 px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle font-label text-label-sm"><span data-design-text-token="label-sm">Pengumuman</span></button>
+        <button type="button" class="shrink-0 px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle font-label text-label-sm"><span data-design-text-token="label-sm">Kompetisi</span></button>
+        <button type="button" class="shrink-0 px-3.5 py-2 rounded-full bg-surface border-[1.5px] border-outline-subtle font-label text-label-sm"><span data-design-text-token="label-sm">Akademik</span></button>
+      </div>
+
+      <!-- Bento Grid -->
+      <section class="grid grid-cols-2 gap-bento-gap">
+        <!-- Large portrait poster tile -->
+        <article class="row-span-2 bg-surface rounded-card border-[1.5px] border-outline p-gutter-sm flex flex-col gap-gutter-sm">
+          <div class="rounded-inner border-[1.5px] border-outline overflow-hidden aspect-[4/5] bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5hfZlfAm32QjJ7WiptiXpuZ5mbVgtS7SRbph2S8URJEcyjwAWwjg-7B5wRDR2Boy9l8Dz8i0yXamcF0ktZehlNwEWomsyVcyUXOxe_ceMtLpil9cgYV3raqqD9qdoFtF_orSyUKHY9hMVDuQXEx3PJDBUM07eTkQq_xaqDlLHIu0Y2HY0jKtg-iHYrTDtIdRyIWsFGmsgVRZK-r7Z14EHtbYS3QBqPF_aftNngbu58kEUb_yhWQzqA1aIIQ" alt="Workshop UI/UX untuk Pemula" class="w-full h-full object-cover">
+          </div>
+          <div class="px-1 flex flex-col gap-1">
+            <h2 class="font-title text-title-md text-on-surface text-balance" data-design-text-token="title-md">Workshop UI/UX untuk Pemula</h2>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Sen 15 Des · Gratis</span>
+          </div>
+        </article>
+
+        <!-- Ochre pinned tile -->
+        <article class="bg-ochre text-on-ochre rounded-card p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Pengumuman penting</span>
+          <p class="font-title text-title-md text-balance" data-design-text-token="title-md">Perpanjangan jadwal registrasi semester genap</p>
+        </article>
+
+        <!-- Small competition tile -->
+        <article class="bg-indigo text-on-indigo rounded-card p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Kompetisi</span>
+          <span class="font-headline text-headline-md text-balance" data-design-text-token="headline-md">Deadline 3 hari lagi</span>
+        </article>
+      </section>
+
+      <!-- List cards with 4:5 poster thumbnail on left -->
+      <section class="flex flex-col gap-bento-gap">
+        <article class="bg-surface rounded-card border-[1.5px] border-outline-subtle p-gutter-md flex gap-gutter-md items-center">
+          <div class="w-20 shrink-0 rounded-inner border-[1.5px] border-outline overflow-hidden aspect-[4/5] bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyqJ7BG9HejHOM8iGL3sTMxBwiNsMTq8Z0-iaDMeW6Pc8M4RYedPYEcPfhpiYeVxinpFwn_sUSCgKcM_LkMfZ125ntrrh6_WqqHC3DXhMmU_fbBlKXYh3PSupdbBZrKFI0X8UvQYlR9BC2wnuL6RhAOeb13n_IvXJ2tEdrOq-zVzvmimMZFbppOBh3GBZMnpmnTJSA6ISmJshY9ytDAYUxqsHTuG_6GO792LdxIBzimS5paVlDf5CeNQiwesuQ" alt="Seminar Nasional Karier Digital" class="w-full h-full object-cover">
+          </div>
+          <div class="flex-1 flex flex-col gap-1 min-w-0">
+            <span class="self-start px-2.5 py-0.5 rounded-full bg-surface-container font-label text-label-sm" data-design-text-token="label-sm">Seminar</span>
+            <h3 class="font-title text-title-md text-on-surface text-balance" data-design-text-token="title-md">Seminar Nasional Karier Digital</h3>
+            <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Sab, 20 Des · Auditorium FTI</span>
+          </div>
+        </article>
+
+        <article class="bg-surface rounded-card border-[1.5px] border-outline-subtle p-gutter-md flex gap-gutter-md items-center">
+          <div class="w-20 shrink-0 rounded-inner border-[1.5px] border-outline overflow-hidden aspect-[4/5] bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHQj91Vvv_SJKZV-vDiTH8bBvP8OykBMpZ5XcsX6J-FSJY3lgSkl2htXWrg055NyUsikfzXZmELSaR1cOrcXNeyqqGbsbHXMgeAIxhVqdS16mS9oPNiKlvErvIo5_M7Xvse5BCntxG8yUpxNd_G_rVMkJQyazFSOcppIZU6Ow3NJgLsVB0FRQcgkJ-9oVr850pqgVQWexOoLG3ZQ_yB593ljAXHxCixaty4SH7yEY1iGyKdW1ym8h9d_Ij5LFgRhM" alt="Kompetisi Bisnis Mahasiswa" class="w-full h-full object-cover">
+          </div>
+          <div class="flex-1 flex flex-col gap-1 min-w-0">
+            <span class="self-start px-2.5 py-0.5 rounded-full bg-part-time text-on-part-time font-label text-label-sm" data-design-text-token="label-sm">Kompetisi</span>
+            <h3 class="font-title text-title-md text-on-surface text-balance" data-design-text-token="title-md">Lomba Inovasi Bisnis UII</h3>
+            <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Rab, 17 Des · Gedung FBE</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="Navigasi utama" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-surface border-t-[1.5px] border-outline-subtle px-page-margin py-2.5 z-20">
+      <ul class="grid grid-cols-4 gap-1">
+        <li><a href="#beranda" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"></path></svg><span class="font-label text-label-sm" data-design-text-token="label-sm">Beranda</span></a></li>
+        <li><a href="#career" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path></svg><span class="font-label text-label-sm" data-design-text-token="label-sm">Career</span></a></li>
+        <li><a href="#info" aria-current="page" class="flex flex-col items-center gap-1 py-1 text-on-background"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg><span class="font-label text-label-sm" data-design-text-token="label-sm">Info</span></a></li>
+        <li><a href="#profil" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"></path></svg><span class="font-label text-label-sm" data-design-text-token="label-sm">Profil</span></a></li>
+      </ul>
+    </nav>
+  </div>
+
+
+</body></html>

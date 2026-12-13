@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Info — SrawungHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tailwind.css">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body class="bg-background text-on-background font-body" data-page="detail-info">
+  <div class="min-h-screen max-w-[390px] mx-auto pb-24 flex flex-col">
+    <!-- Full-width uncropped 4:5 poster at top -->
+    <div class="relative w-full aspect-[4/5] border-b-[1.5px] border-outline bg-surface-container">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyqJ7BG9HejHOM8iGL3sTMxBwiNsMTq8Z0-iaDMeW6Pc8M4RYedPYEcPfhpiYeVxinpFwn_sUSCgKcM_LkMfZ125ntrrh6_WqqHC3DXhMmU_fbBlKXYh3PSupdbBZrKFI0X8UvQYlR9BC2wnuL6RhAOeb13n_IvXJ2tEdrOq-zVzvmimMZFbppOBh3GBZMnpmnTJSA6ISmJshY9ytDAYUxqsHTuG_6GO792LdxIBzimS5paVlDf5CeNQiwesuQ" alt="Poster Seminar Nasional Karier Digital" class="w-full h-full object-contain bg-indigo">
+      <div class="absolute top-gutter-lg left-page-margin">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Kembali" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface border-[1.5px] border-outline text-on-surface active:scale-[0.96] transition-transform duration-button-press">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <main class="px-page-margin pt-gutter-lg grid grid-cols-2 gap-bento-gap">
+      <section class="col-span-2 flex flex-col gap-gutter-sm">
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-3 py-1 rounded-full bg-surface-container font-label text-label-sm" data-design-text-token="label-sm">Seminar dan Workshop</span>
+          <span class="px-3 py-1 rounded-full bg-volunteer text-on-volunteer font-label text-label-sm" data-design-text-token="label-sm">Event</span>
+        </div>
+        <h1 class="font-headline text-display-lg-mobile text-on-background text-balance" data-design-text-token="display-lg-mobile">Seminar Nasional Karier Digital</h1>
+      </section>
+
+      <section class="col-span-2 bg-surface rounded-card border-[1.5px] border-outline-subtle p-gutter-lg flex flex-col gap-1">
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Tanggal dan waktu</span>
+        <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">Sabtu, 20 Des 2026, 09.00 WIB</span>
+      </section>
+
+      <section class="bg-surface rounded-card border-[1.5px] border-outline-subtle p-gutter-lg flex flex-col gap-1">
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Lokasi</span>
+        <span class="font-title text-title-md text-on-surface text-balance" data-design-text-token="title-md">Auditorium Fakultas</span>
+      </section>
+
+      <section class="bg-volunteer text-on-volunteer rounded-card p-gutter-lg flex flex-col gap-1">
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Biaya</span>
+        <span class="font-headline text-headline-md" data-design-text-token="headline-md">Gratis</span>
+      </section>
+
+      <section class="col-span-2 bg-surface-container rounded-card p-gutter-lg flex items-center gap-gutter-md">
+        <div class="w-12 h-12 rounded-inner bg-indigo text-on-indigo border-[1.5px] border-outline flex items-center justify-center font-headline text-title-md shrink-0" data-design-text-token="title-md">DP</div>
+        <div class="flex flex-col">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Penyelenggara</span>
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">DPKA &amp; BEM FTI UII</span>
+        </div>
+      </section>
+
+      <section class="col-span-2 bg-surface rounded-card border-[1.5px] border-outline-subtle p-page-margin">
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+          Sesi diskusi langsung bersama alumni UII yang berkarier di industri teknologi. Membahas persiapan portofolio, magang semester akhir, dan jalur karier produk digital.
+        </p>
+      </section>
+    </main>
+
+    <footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-background border-t-[1.5px] border-outline-subtle px-page-margin py-gutter-md flex items-center gap-bento-gap z-20">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="flex-1 inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg active:scale-[0.96] transition-transform duration-button-press">
+        <span data-design-text-token="label-lg">Ingatkan saya</span>
+      </button>
+      <button type="button" aria-label="Simpan" class="w-12 h-12 rounded-full bg-surface border-[1.5px] border-outline inline-flex items-center justify-center shrink-0">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+      </button>
+      <button type="button" aria-label="Bagikan" class="w-12 h-12 rounded-full bg-surface border-[1.5px] border-outline inline-flex items-center justify-center shrink-0">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"></path></svg>
+      </button>
+    </footer>
+  </div>
+
+
+</body></html>

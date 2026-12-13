@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cari dan Filter — SrawungHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tailwind.css">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body class="bg-background text-on-background font-body" data-page="cari">
+  <div class="min-h-screen max-w-[390px] mx-auto px-page-margin py-section flex flex-col gap-gutter-lg">
+    <header class="flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-bento-gap">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Kembali" class="shrink-0 inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+        </button>
+        <label class="relative flex-1 flex items-center">
+          <span class="sr-only font-label text-label-lg" data-design-text-token="label-lg">Cari</span>
+          <span aria-hidden="true" class="absolute left-4 text-on-surface-variant pointer-events-none">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>
+          </span>
+          <input type="search" value="UI/UX" placeholder="Cari event, peluang..." class="w-full pl-11 pr-4 py-3 rounded-full bg-surface border-[1.5px] border-outline-subtle text-on-surface font-body text-body-lg focus:border-outline focus:ring-0">
+        </label>
+      </div>
+
+      <!-- Segmented: Semua, Career, Info -->
+      <div class="bg-surface-container rounded-full p-1 grid grid-cols-3 gap-1" role="tablist">
+        <button type="button" role="tab" aria-selected="true" class="py-2 rounded-full bg-primary text-on-primary font-label text-label-sm"><span data-design-text-token="label-sm">Semua</span></button>
+        <button type="button" role="tab" aria-selected="false" class="py-2 rounded-full text-on-surface-variant font-label text-label-sm"><span data-design-text-token="label-sm">Career</span></button>
+        <button type="button" role="tab" aria-selected="false" class="py-2 rounded-full text-on-surface-variant font-label text-label-sm"><span data-design-text-token="label-sm">Info</span></button>
+      </div>
+    </header>
+
+    <main class="flex flex-col gap-gutter-lg">
+      <!-- Pencarian terakhir -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Pencarian terakhir</span>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <span class="px-3 py-1.5 rounded-full bg-surface-container font-label text-label-sm" data-design-text-token="label-sm">Desain poster</span>
+          <span class="px-3 py-1.5 rounded-full bg-surface-container font-label text-label-sm" data-design-text-token="label-sm">Workshop UI/UX</span>
+          <span class="px-3 py-1.5 rounded-full bg-surface-container font-label text-label-sm" data-design-text-token="label-sm">Magang FTI</span>
+        </div>
+      </section>
+
+      <!-- Mixed result card -->
+      <article class="bg-surface rounded-card border-[1.5px] border-outline-subtle p-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <div class="w-12 h-12 rounded-inner bg-freelance border-[1.5px] border-outline flex items-center justify-center shrink-0 font-headline text-title-md" data-design-text-token="title-md">KS</div>
+          <div class="min-w-0">
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Desain poster UMKM kopi</h2>
+            <span class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">Career · Rp300.000</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Open Bottom Sheet: Filter -->
+      <section aria-label="Filter" class="bg-surface rounded-card border-[1.5px] border-outline p-page-margin flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Filter</h2>
+          <button type="button" class="font-label text-label-lg text-on-surface-variant underline underline-offset-4" data-design-text-token="label-lg">Atur ulang</button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Modul</span>
+          <div class="flex gap-gutter-sm">
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm"><span data-design-text-token="label-sm">Semua</span></button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-surface-container font-label text-label-sm"><span data-design-text-token="label-sm">Career</span></button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-surface-container font-label text-label-sm"><span data-design-text-token="label-sm">Info</span></button>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Kategori</span>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-freelance border-[1.5px] border-outline text-on-freelance font-label text-label-sm"><span data-design-text-token="label-sm">Freelance</span></button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-part-time text-on-part-time font-label text-label-sm"><span data-design-text-token="label-sm">Part time</span></button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-magang text-on-magang font-label text-label-sm"><span data-design-text-token="label-sm">Magang</span></button>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Keahlian</span>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <button type="button" class="px-3 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm"><span data-design-text-token="label-sm">Figma</span></button>
+            <button type="button" class="px-3 py-1.5 rounded-full bg-surface-container font-label text-label-sm"><span data-design-text-token="label-sm">Canva</span></button>
+            <button type="button" class="px-3 py-1.5 rounded-full bg-surface-container font-label text-label-sm"><span data-design-text-token="label-sm">React</span></button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-bento-gap">
+          <div class="bg-surface-container rounded-inner p-gutter-md flex flex-col gap-1">
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Jam per minggu</span>
+            <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">Maks. 8 jam</span>
+          </div>
+          <div class="bg-surface-container rounded-inner p-gutter-md flex flex-col gap-1">
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Rentang imbalan</span>
+            <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">Rp200rb – 1jt</span>
+          </div>
+        </div>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg active:scale-[0.96] transition-transform duration-button-press">
+          <span data-design-text-token="label-lg">Terapkan</span>
+        </button>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

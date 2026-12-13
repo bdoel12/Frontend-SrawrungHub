@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Career — SrawungHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tailwind.css">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body class="bg-background text-on-background font-body" data-page="detail-career">
+  <div class="min-h-screen max-w-[390px] mx-auto pb-28 flex flex-col">
+    <!-- 16:9 Cover with solid round buttons (no blur) -->
+    <div class="relative w-full aspect-video border-b-[1.5px] border-outline bg-surface-container">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkk5mI5n5LL3P97htBUr0XSTUSh0f-0_69_Y51ObC8sx9yAn2biGYhxA6_ObvlMYhH_kPJTdCglekUr3e_qgjs9tMnEtJ_NNEymLovDTiQyNK0teWG96cyn99XdEoyhjLqQCnHbjjMreLptxLlNFDdd84nGsOfE-xwVJrZ7xquFA4XSEyMbYzo4ca2VtMUe-OU095R_mlrHAEoHACbVgmMOPQPZft_M8Jk9__kkRWfNvI4h7AncklM" alt="Sampul Desain poster UMKM kopi" class="w-full h-full object-cover">
+      <div class="absolute top-gutter-lg left-page-margin right-page-margin flex items-center justify-between">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Kembali" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface border-[1.5px] border-outline text-on-surface active:scale-[0.96] transition-transform duration-button-press">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+        </button>
+        <button type="button" aria-label="Simpan peluang" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface border-[1.5px] border-outline text-on-surface active:scale-[0.96] transition-transform duration-button-press">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <main class="px-page-margin pt-gutter-lg grid grid-cols-2 gap-bento-gap">
+      <!-- Title block -->
+      <section class="col-span-2 bg-freelance text-on-freelance rounded-card p-page-margin flex flex-col gap-gutter-sm">
+        <span class="self-start px-3 py-1 rounded-full bg-surface text-on-surface font-label text-label-sm" data-design-text-token="label-sm">Freelance</span>
+        <h1 class="font-headline text-display-lg-mobile text-balance" data-design-text-token="display-lg-mobile">Desain poster UMKM kopi</h1>
+      </section>
+
+      <!-- Reward -->
+      <section class="bg-surface rounded-card p-gutter-lg border-[1.5px] border-outline-subtle flex flex-col justify-between gap-gutter-xs">
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Imbalan</span>
+        <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">Rp300.000</span>
+      </section>
+
+      <!-- Time -->
+      <section class="bg-surface-container rounded-card p-gutter-lg flex flex-col justify-between gap-gutter-xs">
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Waktu</span>
+        <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">4 jam/minggu, 2 minggu</span>
+      </section>
+
+      <!-- Skills -->
+      <section class="col-span-2 bg-surface rounded-card p-gutter-lg border-[1.5px] border-outline-subtle flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Keahlian</span>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <span class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm" data-design-text-token="label-sm">Figma</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm" data-design-text-token="label-sm">Canva</span>
+        </div>
+      </section>
+
+      <!-- Description -->
+      <section class="col-span-2 bg-surface rounded-card p-page-margin border-[1.5px] border-outline-subtle flex flex-col gap-gutter-sm">
+        <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Tentang peluang</h2>
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+          Membuat 3 poster promosi menu kopi susu dingin untuk Instagram dan cetak ukuran A3. Aset foto produk sudah tersedia, tinggal disusun dengan gaya visual hangat dan rapi.
+        </p>
+      </section>
+
+      <!-- Giver -->
+      <section class="col-span-2 bg-surface-container rounded-card p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-12 h-12 rounded-inner bg-freelance border-[1.5px] border-outline flex items-center justify-center font-headline text-title-md" data-design-text-token="title-md">KS</div>
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Kopi Sudut</span>
+            <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Yogyakarta</span>
+          </div>
+        </div>
+        <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-diterima text-on-diterima font-label text-label-sm" data-design-text-token="label-sm">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+          Terverifikasi
+        </span>
+      </section>
+    </main>
+
+    <footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-background border-t-[1.5px] border-outline-subtle px-page-margin py-gutter-md flex flex-col items-center gap-gutter-sm z-20">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg active:scale-[0.96] transition-transform duration-button-press">
+        <span data-design-text-token="label-lg">Lamar sekarang</span>
+      </button>
+      <a href="#laporkan" class="font-label text-label-sm text-on-surface-variant hover:text-on-background" data-design-text-token="label-sm">Laporkan peluang</a>
+    </footer>
+  </div>
+
+
+</body></html>
