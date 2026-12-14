@@ -57,16 +57,13 @@
     var url = PAGES[key] + (o.q !== undefined ? '?q=' + encodeURIComponent(o.q) : '');
     ss('dir', o.tab ? 'tab' : 'f');
     if (!o.replace && !o.tab) ss('depth', String((parseInt(ss('depth') || '0', 10)) + 1));
-    document.body.classList.add('sr-leaving');
-    setTimeout(function () { if (o.replace || o.tab) location.replace(url); else location.href = url; }, reduced ? 0 : 170);
+    if (o.replace || o.tab) location.replace(url); else location.href = url;
   }
   function back() {
     var d = parseInt(ss('depth') || '0', 10);
     if (d > 0 && history.length > 1) {
       ss('depth', String(d - 1)); ss('dir', 'b');
-      document.documentElement.classList.add('sr-b-out');
-      document.body.classList.add('sr-leaving');
-      setTimeout(function () { history.back(); }, reduced ? 0 : 170);
+      history.back();
     } else {
       ss('dir', 'b');
       go(BACK_FALLBACK[page] || 'beranda', { replace: true });
@@ -191,7 +188,11 @@
   function fallbackSrc(alt) {
     alt = alt || 'SrawungHub';
     var bg = PAL[hash(alt) % PAL.length], fg = bg === '#2F3E6B' ? '#F2EBDD' : '#1A1714', svg;
-    if (/^Foto /.test(alt)) {
+    if (/^Ilustrasi/.test(alt)) {
+      svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#FAF6EE"/><path d="M60 210c-10-80 60-150 140-150s150 50 140 140-70 140-150 140S70 290 60 210z" fill="' + bg + '"/>' +
+        '<g fill="none" stroke="#1A1714" stroke-opacity=".5" stroke-width="3"><circle cx="200" cy="150" r="46"/><circle cx="154" cy="196" r="46"/><circle cx="246" cy="196" r="46"/><circle cx="200" cy="242" r="46"/></g>' +
+        '<rect x="90" y="330" width="220" height="6" rx="3" fill="#2F3E6B"/><rect x="130" y="344" width="140" height="6" rx="3" fill="#7A4A2B"/></svg>';
+    } else if (/^Foto /.test(alt)) {
       var nm = alt.replace(/^Foto /, '').split(' '), ini = (nm[0][0] + (nm[1] ? nm[1][0] : '')).toUpperCase();
       svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="' + bg + '"/><text x="100" y="124" font-family="Arial,sans-serif" font-weight="700" font-size="76" text-anchor="middle" fill="' + fg + '">' + ini + '</text></svg>';
     } else {
@@ -205,6 +206,15 @@
   }
   function fixImages() {
     $$('img').forEach(function (img) {
+      var orig = img.getAttribute('src') || '';
+      if (/^https?:/.test(orig) && !img.complete) {
+        /* tampilkan gambar cadangan seketika, tukar dengan aslinya begitu selesai dimuat */
+        img.src = fallbackSrc(img.alt);
+        var pre = new Image(); pre.referrerPolicy = 'no-referrer';
+        pre.onload = function () { img.src = orig; };
+        pre.src = orig;
+        return;
+      }
       function fb() { if (img.getAttribute('data-sr-fb')) return; img.setAttribute('data-sr-fb', '1'); img.src = fallbackSrc(img.alt); }
       img.addEventListener('error', fb);
       if (img.complete && img.naturalWidth === 0) fb();
@@ -216,10 +226,10 @@
     var dir = ss('dir'); ss('dir', null);
     var de = document.documentElement;
     if (dir === 'b') de.classList.add('sr-b'); else if (dir === 'f') de.classList.add('sr-f');
-    if (dir !== 'tab') {
+    if (dir === 'f') {
       var main = $('main');
       var kids = main ? Array.prototype.slice.call(main.children).slice(0, 10) : [];
-      if (!reduced) kids.forEach(function (k, i) { k.classList.add('sr-st'); k.style.animationDelay = (120 + i * 55) + 'ms'; });
+      if (!reduced) kids.forEach(function (k, i) { k.classList.add('sr-st'); k.style.animationDelay = (30 + i * 35) + 'ms'; });
     }
     window.addEventListener('pageshow', function (e) {
       document.body.classList.remove('sr-leaving'); de.classList.remove('sr-b-out');
@@ -340,7 +350,7 @@
       if (!em.value.trim() || !/^[^@\s]+@students\.uii\.ac\.id$/i.test(em.value.trim())) { bad(em, 'Pakai email kampus yang berakhiran @students.uii.ac.id'); return; }
       if (pw.value.length < 8) { bad(pw, 'Kata sandi minimal 8 karakter'); return; }
       ss('role', 'mahasiswa');
-      busy(btn, 900, function () { if (login) { ss('toast', 'Sugeng rawuh kembali'); go('beranda', { replace: true }); } else go('buat'); });
+      busy(btn, 550, function () { if (login) { ss('toast', 'Sugeng rawuh kembali'); go('beranda', { replace: true }); } else go('buat'); });
     }
     if (form) form.addEventListener('submit', submit); else btn.addEventListener('click', submit);
   };
@@ -355,7 +365,7 @@
       if (!/^(19|20)\d{2}$/.test(thn.value.trim())) { bad(thn, 'Isi tahun lulus, contoh 2022'); return; }
       if (pw.value.length < 8) { bad(pw, 'Kata sandi minimal 8 karakter'); return; }
       ss('role', 'alumni');
-      busy(btn, 1000, function () { toast('Pengajuan terkirim. Verifikasi diproses 1 sampai 2 hari kerja'); setTimeout(function () { go('buat'); }, 1500); });
+      busy(btn, 650, function () { toast('Pengajuan terkirim. Verifikasi diproses 1 sampai 2 hari kerja'); setTimeout(function () { go('buat'); }, 1500); });
     }
     if (form) form.addEventListener('submit', submit); else btn.addEventListener('click', submit);
   };
@@ -379,7 +389,7 @@
     var done = btnText('Selesai')[0], nm = $('input[type="text"]');
     done.addEventListener('click', function () {
       if (!nm.value.trim()) { bad(nm, 'Isi nama lengkapmu dulu'); return; }
-      busy(done, 900, function () { ss('toast', 'Profil tersimpan. Sugeng rawuh, ' + nm.value.trim().split(' ')[0]); go('beranda', { replace: true }); });
+      busy(done, 550, function () { ss('toast', 'Profil tersimpan. Sugeng rawuh, ' + nm.value.trim().split(' ')[0]); go('beranda', { replace: true }); });
     });
     if (ss('depth') === '0' || document.referrer.indexOf('12-profil') > -1) {
       var h = $('h1'); if (document.referrer.indexOf('12-profil') > -1 && h) h.textContent = 'Ubah profilmu';
@@ -424,7 +434,7 @@
           else if (label === 'Event') ok = /Event|Seminar|Workshop|Lomba|Kompetisi/.test(txt);
           else ok = txt.indexOf(label) > -1;
         }
-        if (ok) { a.hidden = false; shown++; if (!reduced) { a.style.animation = 'none'; void a.offsetWidth; a.style.animation = 'sr-up .4s var(--sr-ease) both'; } } else a.hidden = true;
+        if (ok) { a.hidden = false; shown++; if (!reduced) { a.style.animation = 'none'; void a.offsetWidth; a.style.animation = 'sr-up .4s var(--sr-ease) backwards'; } } else a.hidden = true;
       });
       empty.hidden = shown > 0;
     }
@@ -463,7 +473,7 @@
     var ta = $('#motivasi-input'), send = $('[data-component-id="button-primary"]');
     send.addEventListener('click', function () {
       if (ta.value.trim().length < 20) { bad(ta, 'Ceritakan motivasimu dulu, minimal 20 karakter'); return; }
-      busy(send, 1000, function () { ss('applied', '1'); go('sukses', { replace: true }); });
+      busy(send, 650, function () { ss('applied', '1'); go('sukses', { replace: true }); });
     });
   };
 
@@ -540,7 +550,7 @@
     pub.addEventListener('click', function () {
       if (!types.some(function (b) { return b.classList.contains('sr-sel'); })) { bad(types[0].parentNode, 'Pilih jenis peluangnya dulu'); return; }
       if (!ti || !ti.value.trim()) { bad(ti, 'Beri judul peluangmu dulu'); return; }
-      busy(pub, 1000, function () { ss('toast', 'Peluang terbit. Pelamar sudah bisa melihatnya'); go('career', { replace: true }); });
+      busy(pub, 650, function () { ss('toast', 'Peluang terbit. Pelamar sudah bisa melihatnya'); go('career', { replace: true }); });
     });
   };
 
@@ -633,7 +643,7 @@
         var a = document.createElement('article');
         a.className = 'bg-surface rounded-card border-[1.5px] border-outline-subtle p-gutter-md flex items-center justify-between gap-gutter-md sr-tap';
         a.innerHTML = rowHtml(r); a.setAttribute('role', 'link'); a.tabIndex = 0;
-        if (!reduced) { a.style.animation = 'sr-up .4s var(--sr-ease) both'; a.style.animationDelay = Math.min(i, 8) * 40 + 'ms'; }
+        if (!reduced) { a.style.animation = 'sr-up .4s var(--sr-ease) backwards'; a.style.animationDelay = Math.min(i, 8) * 40 + 'ms'; }
         a.addEventListener('click', function () { go(r.to); });
         a.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(r.to); });
         list.appendChild(a);

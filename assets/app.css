@@ -6,18 +6,14 @@ body{-webkit-tap-highlight-color:transparent;overflow-x:hidden}
 
 /* transisi antar halaman */
 @keyframes sr-fade{from{opacity:0}to{opacity:1}}
-@keyframes sr-in-f{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
-@keyframes sr-in-b{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
-@keyframes sr-up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-body{animation:sr-fade .22s ease both}
-html.sr-f body>div:first-of-type{animation:sr-in-f .38s var(--sr-ease) both}
-html.sr-b body>div:first-of-type{animation:sr-in-b .38s var(--sr-ease) both}
-.sr-st{animation:sr-up .5s var(--sr-ease) both}
-body{transition:opacity .16s ease}
-body.sr-leaving{opacity:0;pointer-events:none}
-body.sr-leaving>div:first-of-type{transition:transform .16s ease;transform:translateX(-14px)}
-html.sr-b-out body.sr-leaving>div:first-of-type{transform:translateX(14px)}
-
+@keyframes sr-in-f{from{opacity:.4;transform:translateX(22px)}to{opacity:1;transform:none}}
+@keyframes sr-in-b{from{opacity:.4;transform:translateX(-22px)}to{opacity:1;transform:none}}
+@keyframes sr-up{from{opacity:.25;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* hanya anak non-fixed: transform di leluhur nav/footer membuatnya ikut menggulir */
+html.sr-f body>div:first-of-type>:not(nav):not(footer){animation:sr-in-f .28s var(--sr-ease) backwards}
+html.sr-b body>div:first-of-type>:not(nav):not(footer){animation:sr-in-b .28s var(--sr-ease) backwards}
+.sr-st{animation:sr-up .38s var(--sr-ease) backwards}
+html.sr-b-out 
 /* sentuhan */
 .sr-tap{cursor:pointer;transition:transform .18s var(--sr-ease),box-shadow .18s}
 .sr-tap:active{transform:scale(.975)}
@@ -41,7 +37,7 @@ button{touch-action:manipulation}
 /* bottom sheet */
 .sr-overlay{position:fixed;inset:0;background:rgba(26,23,20,.48);opacity:0;pointer-events:none;transition:opacity .28s;z-index:70}
 .sr-overlay.on{opacity:1;pointer-events:auto}
-.sr-sheet{position:fixed;left:50%;bottom:0;width:100%;max-width:390px;z-index:71;max-height:90vh;overflow:auto;transform:translate(-50%,108%);transition:transform .38s var(--sr-ease);background:var(--sr-card);border:1.5px solid var(--sr-ink);border-bottom:0;border-radius:24px 24px 0 0;padding:10px 20px calc(24px + env(safe-area-inset-bottom,0px))}
+.sr-sheet{position:fixed;left:50%;bottom:0;width:100%;max-width:390px;z-index:71;max-height:90vh;overflow:auto;transform:translate(-50%,108%);transition:transform .28s var(--sr-ease);background:var(--sr-card);border:1.5px solid var(--sr-ink);border-bottom:0;border-radius:24px 24px 0 0;padding:10px 20px calc(24px + env(safe-area-inset-bottom,0px))}
 .sr-sheet.on{transform:translate(-50%,0)}
 .sr-sheet.sr-plain{padding:0;background:transparent;border:0}
 .sr-grab{display:flex;justify-content:center;padding:4px 0 12px}
@@ -57,9 +53,22 @@ button{touch-action:manipulation}
 }
 
 /* tab bar */
-nav{overflow:hidden}
+nav{padding-bottom:max(10px,env(safe-area-inset-bottom,0px))}
 nav a{transition:color .2s,transform .2s var(--sr-ease)}
 nav a:active{transform:scale(.88)}
 .sr-ind{position:absolute;top:0;left:0;width:28px;height:4px;border-radius:0 0 4px 4px;background:var(--sr-ink);transition:transform .45s cubic-bezier(.3,1.35,.5,1);pointer-events:none}
 @keyframes sr-pop{0%{transform:scale(.7) translateY(4px)}55%{transform:scale(1.22) translateY(-3px)}100%{transform:none}}
 .sr-pop{animation:sr-pop .5s cubic-bezier(.3,1.5,.5,1) .12s both;transform-origin:center bottom}
+
+/* scroller melebar sampai tepi layar */
+.sr-scroller{scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;scroll-padding-inline:20px}
+.sr-scroller::-webkit-scrollbar{display:none}
+.sr-scroller>*{scroll-snap-align:start}
+.min-h-screen{min-height:100vh;min-height:100dvh}
+
+/* pindah halaman tanpa layar kosong: halaman lama tetap tampil sampai yang baru siap */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.16s;animation-timing-function:ease-out}
+nav[aria-label]{view-transition-name:sr-tabbar}
+::view-transition-group(sr-tabbar){animation-duration:0s}
+img{transition:opacity .25s ease}
