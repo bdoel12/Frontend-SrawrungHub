@@ -2,6 +2,105 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Onboarding — SrawungHub</title>
+  <script id="tailwind-config" data-stitch-original-src="7e0a76dfbf9a9de3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F2EBDD',
+        'on-background': '#1A1714',
+        'surface': '#FAF6EE',
+        'on-surface': '#1A1714',
+        'surface-container': '#E6DEC9',
+        'on-surface-container': '#1A1714',
+        'on-surface-variant': '#4F483E',
+        'primary': '#1A1714',
+        'on-primary': '#F2EBDD',
+        'secondary': '#E6DEC9',
+        'on-secondary': '#1A1714',
+        'indigo': '#2F3E6B',
+        'on-indigo': '#F2EBDD',
+        'soga': '#7A4A2B',
+        'on-soga': '#F2EBDD',
+        'ochre': '#D9A441',
+        'on-ochre': '#1A1714',
+        'outline': '#1A1714',
+        'outline-subtle': '#C7BFA9',
+        'freelance': '#F2D58A',
+        'on-freelance': '#1A1714',
+        'part-time': '#C3CCE8',
+        'on-part-time': '#1A1714',
+        'magang': '#E6C7A8',
+        'on-magang': '#1A1714',
+        'volunteer': '#CFE0B5',
+        'on-volunteer': '#1A1714',
+        'project-collab': '#F2BBA8',
+        'on-project-collab': '#1A1714',
+        'menunggu': '#FFE58A',
+        'on-menunggu': '#1A1714',
+        'diterima': '#CFE0B5',
+        'on-diterima': '#1A1714',
+        'ditolak': '#FFB8B0',
+        'on-ditolak': '#1A1714',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'inner': '12px',
+        'DEFAULT': '20px',
+        'card': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'bento-gap': '10px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'page-margin': '20px',
+        'section': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"Bricolage Grotesque"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '28px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '24px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '22px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'button-press': '100ms',
+        'page-transition': '250ms',
+        'sheet-rise': '320ms',
+      },
+      transitionDelay: {
+        'button-press': '0ms',
+        'page-transition': '0ms',
+        'sheet-rise': '0ms',
+      },
+      transitionTimingFunction: {
+        'button-press': 'ease-out',
+        'page-transition': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-rise': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/tailwind.css">
 <link rel="stylesheet" href="assets/app.css">
@@ -23,25 +122,8 @@
     <main class="px-page-margin py-gutter-lg flex-1 flex flex-col justify-center">
       <!-- Slide 1 -->
       <section data-slide="0" class="flex flex-col gap-gutter-lg">
-        <div class="grid grid-cols-2 gap-bento-gap">
-          <!-- Kawung indigo tile -->
-          <div class="relative overflow-hidden bg-indigo text-on-indigo rounded-card p-gutter-lg min-h-[168px] flex flex-col justify-between">
-            <svg aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full text-on-indigo opacity-15" viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
-              <defs><pattern id="kw1" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="0" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="40" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="20" cy="40" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="0" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle></pattern></defs>
-              <rect width="120" height="120" fill="url(#kw1)"></rect>
-            </svg>
-            <span class="relative px-2.5 py-1 self-start rounded-full bg-surface text-on-surface font-label text-label-sm" data-design-text-token="label-sm">UII</span>
-            <span class="relative font-headline text-headline-md" data-design-text-token="headline-md">Info &amp; Peluang</span>
-          </div>
-          <!-- Portrait poster tile -->
-          <div class="row-span-2 rounded-card border-[1.5px] border-outline overflow-hidden bg-surface-container">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyqJ7BG9HejHOM8iGL3sTMxBwiNsMTq8Z0-iaDMeW6Pc8M4RYedPYEcPfhpiYeVxinpFwn_sUSCgKcM_LkMfZ125ntrrh6_WqqHC3DXhMmU_fbBlKXYh3PSupdbBZrKFI0X8UvQYlR9BC2wnuL6RhAOeb13n_IvXJ2tEdrOq-zVzvmimMZFbppOBh3GBZMnpmnTJSA6ISmJshY9ytDAYUxqsHTuG_6GO792LdxIBzimS5paVlDf5CeNQiwesuQ" alt="Poster Seminar Nasional Karier Digital" class="w-full h-full object-cover aspect-[4/5]">
-          </div>
-          <!-- Category block -->
-          <div class="bg-freelance text-on-freelance rounded-card p-gutter-lg flex items-center justify-between">
-            <span class="font-label text-label-lg" data-design-text-token="label-lg">Freelance</span>
-            <div class="w-5 h-5 rounded-full bg-primary"></div>
-          </div>
+        <div class="rounded-card overflow-hidden aspect-square">
+          <img referrerpolicy="no-referrer" src="assets/img/onboarding1.jpg" alt="Ilustrasi Universitas Islam Indonesia dan peluang SrawungHub" class="w-full h-full object-cover" data-stitch-original-src="67753627d42fdde8===../../uploads/onboarding1-5d5f88.jpg">
         </div>
         <div class="flex flex-col gap-gutter-sm">
           <h1 class="font-headline text-display-lg-mobile text-on-background text-balance" data-design-text-token="display-lg-mobile">Satu tempat untuk civitas UII</h1>
@@ -51,21 +133,8 @@
 
       <!-- Slide 2 -->
       <section data-slide="1" class="hidden flex-col gap-gutter-lg">
-        <div class="grid grid-cols-2 gap-bento-gap">
-          <div class="row-span-2 rounded-card border-[1.5px] border-outline overflow-hidden bg-surface-container">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5hfZlfAm32QjJ7WiptiXpuZ5mbVgtS7SRbph2S8URJEcyjwAWwjg-7B5wRDR2Boy9l8Dz8i0yXamcF0ktZehlNwEWomsyVcyUXOxe_ceMtLpil9cgYV3raqqD9qdoFtF_orSyUKHY9hMVDuQXEx3PJDBUM07eTkQq_xaqDlLHIu0Y2HY0jKtg-iHYrTDtIdRyIWsFGmsgVRZK-r7Z14EHtbYS3QBqPF_aftNngbu58kEUb_yhWQzqA1aIIQ" alt="Poster Workshop UI/UX" class="w-full h-full object-cover aspect-[4/5]">
-          </div>
-          <div class="relative overflow-hidden bg-soga text-on-soga rounded-card p-gutter-lg min-h-[140px] flex flex-col justify-between">
-            <svg aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full text-on-soga opacity-15" viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
-              <defs><pattern id="kw2" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="0" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="40" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="20" cy="40" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="0" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle></pattern></defs>
-              <rect width="120" height="120" fill="url(#kw2)"></rect>
-            </svg>
-            <span class="relative font-headline text-headline-md" data-design-text-token="headline-md">Srawung Career</span>
-          </div>
-          <div class="bg-part-time text-on-part-time rounded-card p-gutter-lg flex flex-col gap-1">
-            <span class="font-label text-label-sm" data-design-text-token="label-sm">Part time · Magang</span>
-            <span class="font-title text-title-md" data-design-text-token="title-md">Kerja nyata</span>
-          </div>
+        <div class="rounded-card overflow-hidden aspect-square">
+          <img referrerpolicy="no-referrer" src="assets/img/onboarding2.jpg" alt="Ilustrasi mahasiswi UII mencari peluang di SrawungHub" class="w-full h-full object-cover" data-stitch-original-src="f146fc3fcce92a83===../../uploads/onboarding2-83eae2.jpg">
         </div>
         <div class="flex flex-col gap-gutter-sm">
           <h1 class="font-headline text-display-lg-mobile text-on-background text-balance" data-design-text-token="display-lg-mobile">Cari peluang, bukan cuma info</h1>
@@ -75,21 +144,8 @@
 
       <!-- Slide 3 -->
       <section data-slide="2" class="hidden flex-col gap-gutter-lg">
-        <div class="grid grid-cols-2 gap-bento-gap">
-          <div class="bg-volunteer text-on-volunteer rounded-card p-gutter-lg flex flex-col justify-between min-h-[120px]">
-            <span class="font-label text-label-sm" data-design-text-token="label-sm">Volunteer</span>
-            <span class="font-title text-title-md" data-design-text-token="title-md">Lintas fakultas</span>
-          </div>
-          <div class="row-span-2 rounded-card border-[1.5px] border-outline overflow-hidden bg-surface-container">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHQj91Vvv_SJKZV-vDiTH8bBvP8OykBMpZ5XcsX6J-FSJY3lgSkl2htXWrg055NyUsikfzXZmELSaR1cOrcXNeyqqGbsbHXMgeAIxhVqdS16mS9oPNiKlvErvIo5_M7Xvse5BCntxG8yUpxNd_G_rVMkJQyazFSOcppIZU6Ow3NJgLsVB0FRQcgkJ-9oVr850pqgVQWexOoLG3ZQ_yB593ljAXHxCixaty4SH7yEY1iGyKdW1ym8h9d_Ij5LFgRhM" alt="Poster Kompetisi" class="w-full h-full object-cover aspect-[4/5]">
-          </div>
-          <div class="relative overflow-hidden bg-indigo text-on-indigo rounded-card p-gutter-lg min-h-[140px] flex items-end">
-            <svg aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full text-on-indigo opacity-15" viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
-              <defs><pattern id="kw3" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="0" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="40" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="20" cy="40" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle><circle cx="0" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1.5"></circle></pattern></defs>
-              <rect width="120" height="120" fill="url(#kw3)"></rect>
-            </svg>
-            <span class="relative font-headline text-headline-md" data-design-text-token="headline-md">Alumni &amp; Mahasiswa</span>
-          </div>
+        <div class="rounded-card overflow-hidden aspect-square">
+          <img referrerpolicy="no-referrer" src="assets/img/onboarding3.jpg" alt="Ilustrasi kolaborasi mahasiswa dan alumni UII" class="w-full h-full object-cover" data-stitch-original-src="e7d5c692b27ae469===../../uploads/onboarding3-e17d2a.jpg">
         </div>
         <div class="flex flex-col gap-gutter-sm">
           <h1 class="font-headline text-display-lg-mobile text-on-background text-balance" data-design-text-token="display-lg-mobile">Kenal, bergaul, tumbuh bareng</h1>
